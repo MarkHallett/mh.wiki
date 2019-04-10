@@ -1,7 +1,7 @@
 # Testing
-To run the acceptance tests
-`cd tests/acceptance`
+To run the acceptance tests<br /> 
+`cd tests/acceptance`<br /> 
 `behave`
 
-to skip slow tests
-`behave --tags'not @slow'`
+to skip slow tests<br /> 
+`behave --tags="not @slow"`

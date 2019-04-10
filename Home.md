@@ -19,3 +19,5 @@ Example usage
 
 ## Other uses
 * [Testing](Testing)
+* [Logging](Logging)
+* [Exceptions](Exceptions)

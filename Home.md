@@ -8,7 +8,7 @@ mh package is an example Package
 * [exception handling]
 <br /> 
 
-## Usage
+## Basic usage
 To install, `pip install mh`<br /> 
 To import `import mh`<br /> 
 <br /> 
@@ -16,3 +16,6 @@ Example usage
 * `print mh.EG_VAR2`<br /> 
 * `print mh.testFunction()`<br /> 
 * `print mh.Mh().runMh()`<br /> 
+
+## Other uses
+* [Testing](Testing)

@@ -2,7 +2,7 @@
 mh package is an example Package
 
 ## To show 
-* package distirbution
+* package distribution
 * package testing (unit, integration and acceptance)
 * [logging]
 * [exception handling]
